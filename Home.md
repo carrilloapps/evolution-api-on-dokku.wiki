@@ -76,7 +76,7 @@ For 1-10 users, you'll need:
 - **[Performance & Optimization](docs/performance.md)** - Tips for scaling and optimization
 - **[Redis Integration](docs/redis-integration.md)** - Optional Redis caching guide (for 50+ users)
 - **[Useful Commands](docs/useful-commands.md)** - Common management commands
-- **[Changelog](docs/changelog.md)** - Version history and updates
+- **[Changelog](/carrilloapps/evolution-api-on-dokku/blob/master/docs/changelog.md)** - Version history and updates
 
 ## Features
 

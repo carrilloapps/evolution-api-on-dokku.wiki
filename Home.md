@@ -91,15 +91,15 @@ For 1-10 users, you'll need:
 
 ## Contributing
 
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on how to get started.
+We welcome contributions! Please see our [Contributing Guidelines](/carrilloapps/evolution-api-on-dokku/blob/master/CONTRIBUTING.md) for details on how to get started.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](/carrilloapps/evolution-api-on-dokku/blob/master/LICENSE) file for details.
 
 ## Code of Conduct
 
-This project adheres to a [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
+This project adheres to a [Code of Conduct](/carrilloapps/evolution-api-on-dokku/blob/master/CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
 
 ## Acknowledgments
 

@@ -298,10 +298,10 @@ You should receive a successful response from Evolution API.
 
 ## Next Steps
 
-- Review [System Requirements](system-requirements.md) to optimize resources
-- Check [Configuration](configuration.md) for advanced settings
-- Read [Performance & Optimization](performance.md) for scaling tips
-- See [Useful Commands](useful-commands.md) for management tasks
+- Review [System Requirements](/carrilloapps/evolution-api-on-dokku/wiki/System-Requirements) to optimize resources
+- Check [Configuration](/carrilloapps/evolution-api-on-dokku/wiki/Configuration) for advanced settings
+- Read [Performance & Optimization](/carrilloapps/evolution-api-on-dokku/wiki/Performance-&-Optimization) for scaling tips
+- See [Useful Commands](/carrilloapps/evolution-api-on-dokku/wiki/Useful-Commands) for management tasks
 
 ## Troubleshooting
 

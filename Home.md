@@ -70,12 +70,12 @@ For 1-10 users, you'll need:
 
 ## Documentation
 
-- **[Installation Guide](docs/installation.md)** - Complete step-by-step installation process
-- **[System Requirements](docs/system-requirements.md)** - Hardware and software requirements
-- **[Configuration](docs/configuration.md)** - Environment variables and settings
-- **[Performance & Optimization](docs/performance.md)** - Tips for scaling and optimization
-- **[Redis Integration](docs/redis-integration.md)** - Optional Redis caching guide (for 50+ users)
-- **[Useful Commands](docs/useful-commands.md)** - Common management commands
+- **[Installation Guide](wiki/Installation-Guide)** - Complete step-by-step installation process
+- **[System Requirements](wiki/System-Requirements)** - Hardware and software requirements
+- **[Configuration](wiki/Configuration)** - Environment variables and settings
+- **[Performance & Optimization](wiki/Performance-&-Optimization)** - Tips for scaling and optimization
+- **[Redis Integration](wiki/Redis-Integration-Guide-(Optional))** - Optional Redis caching guide (for 50+ users)
+- **[Useful Commands](wiki/Useful-Commands)** - Common management commands
 - **[Changelog](/carrilloapps/evolution-api-on-dokku/blob/master/docs/changelog.md)** - Version history and updates
 
 ## Features
